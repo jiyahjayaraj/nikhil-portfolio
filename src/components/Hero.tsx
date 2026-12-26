@@ -89,7 +89,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-0 lg:min-h-[85vh] flex items-center justify-center overflow-hidden px-3.5 sm:px-6 lg:px-16 pt-12 sm:pt-16 md:pt-32 pb-4 sm:pb-6 lg:py-16"
+      className="relative min-h-[calc(100svh-64px)] lg:min-h-[85vh] flex items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-16 pt-20 pb-8 sm:pt-16 sm:pb-6 md:pt-32 lg:py-16"
     >
       {/* Background Grid Pattern */}
       <div className="absolute inset-0 bg-[radial-gradient(var(--border)_1px,transparent_1px)] [background-size:32px_32px] pointer-events-none opacity-40 z-0" />
@@ -108,7 +108,7 @@ export default function Hero() {
             <AnimatePresence>
               {isLoaded && (
                 <motion.div
-                  className="absolute pointer-events-none font-sans font-light select-none text-text-primary z-0 whitespace-nowrap"
+                  className="absolute pointer-events-none font-sans font-light select-none text-text-primary z-0 whitespace-nowrap lg:hidden"
                   variants={helloVariantsMobile}
                   initial="hidden"
                   animate="visible"
@@ -119,7 +119,7 @@ export default function Hero() {
             </AnimatePresence>
 
             <motion.div
-              className="text-[0.9375rem] sm:text-[1.15rem] font-normal leading-[1.5] text-text-secondary z-10 relative pt-1"
+              className="text-[1.05rem] sm:text-[1.15rem] font-normal leading-[1.5] text-text-secondary z-10 relative pt-1"
               variants={revealVariants}
               initial="hidden"
               animate={isLoaded ? "visible" : "hidden"}
@@ -131,7 +131,7 @@ export default function Hero() {
 
           {/* 2. Hero Title */}
           <motion.h1
-            className="font-serif font-normal text-[1.75rem] sm:text-[2.5rem] leading-[1.22] sm:leading-[1.3] tracking-[0.01em] text-text-primary mb-3 sm:mb-4 relative z-10 lining-nums max-w-full sm:max-w-xl px-1"
+            className="font-serif font-normal text-[2rem] sm:text-[2.5rem] leading-[1.18] sm:leading-[1.3] tracking-[0.01em] text-text-primary mb-4 sm:mb-4 relative z-10 lining-nums max-w-full sm:max-w-xl px-1"
             variants={revealVariants}
             initial="hidden"
             animate={isLoaded ? "visible" : "hidden"}
@@ -150,7 +150,7 @@ export default function Hero() {
             animate={isLoaded ? "visible" : "hidden"}
             custom={1.8}
           >
-            <div className="relative rounded-[18px] sm:rounded-[24px] overflow-hidden border border-white/20 shadow-[0_16px_40px_rgba(0,0,0,0.8)] bg-[#050505] p-4 sm:p-8">
+            <div className="relative rounded-[20px] sm:rounded-[24px] overflow-hidden border border-white/20 shadow-[0_16px_40px_rgba(0,0,0,0.8)] bg-[#050505] p-5 sm:p-8">
               
               {/* Live Looping Video Background (High Opacity + 45% Overlay) */}
               <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
@@ -168,9 +168,9 @@ export default function Hero() {
               </div>
 
               {/* Readable Description Text on top */}
-              <p className="relative z-20 text-[0.875rem] sm:text-[1.125rem] font-medium leading-[1.55] text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)] text-center">
+              <p className="relative z-20 text-[0.95rem] sm:text-[1.125rem] font-medium leading-[1.6] text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)] text-center">
                 I craft high-impact 3D animations, photorealistic product renders, and immersive visual productions.
-                Backed by years of CGI experience, I combine detailed modeling with advanced lighting and texturing in <strong className="font-semibold text-white underline underline-offset-2 decoration-highlight">Blender</strong>, <strong className="font-semibold text-white underline underline-offset-2 decoration-highlight">3ds Max</strong>, <strong className="font-semibold text-white underline underline-offset-2 decoration-highlight">ZBrush</strong>, and <strong className="font-semibold text-white underline underline-offset-2 decoration-highlight">Photoshop</strong> to deliver complete visual stories.
+                Backed by years of CGI experience, I combine detailed modeling with advanced lighting and texturing in <strong className="font-semibold text-white">Blender</strong>, <strong className="font-semibold text-white">3ds Max</strong>, <strong className="font-semibold text-white">ZBrush</strong>, and <strong className="font-semibold text-white">Photoshop</strong> to deliver complete visual stories.
               </p>
 
             </div>
@@ -356,7 +356,7 @@ function UnderlineHighlight({ children, delay }: { children: React.ReactNode; de
     <span className="relative inline-block">
       {children}
       <svg
-        className="absolute left-0 bottom-[-4px] w-full h-[6px] overflow-visible pointer-events-none"
+        className="absolute left-0 bottom-[-4px] w-full h-[6px] overflow-visible pointer-events-none hidden sm:block"
         viewBox="0 0 100 10"
         preserveAspectRatio="none"
       >
