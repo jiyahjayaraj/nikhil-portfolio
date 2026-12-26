@@ -44,7 +44,7 @@ export default function Header() {
   return (
     <>
       <header
-        className={`w-full left-0 right-0 z-[1000] px-5 lg:px-8 py-4 transition-all duration-300 ${isSticky
+        className={`w-full left-0 right-0 z-[1000] px-3.5 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 transition-all duration-300 ${isSticky
             ? `fixed top-0 bg-surface border-b border-border-color shadow-[0_12px_24px_-18px_rgba(0,0,0,0.35)] transition-transform duration-350 ${isLeaving ? "-translate-y-full" : "translate-y-0"
             }`
             : "absolute top-0 bg-transparent border-b border-transparent"
@@ -55,15 +55,15 @@ export default function Header() {
           <div className="brand">
             <a
               href="#"
-              className="font-serif italic font-normal text-lg tracking-[0.06em] text-text-primary hover:opacity-85 transition-opacity"
+              className="font-serif italic font-normal text-base sm:text-lg tracking-[0.06em] text-text-primary hover:opacity-85 transition-opacity"
             >
               Nikhil VT
             </a>
           </div>
 
           {/* Navigation Links */}
-          <nav className="flex items-center">
-            <ul className="flex items-center gap-5 sm:gap-8 text-[0.875rem] sm:text-[0.9375rem] font-light text-text-secondary">
+          <nav className="hidden sm:flex items-center" aria-label="Main navigation">
+            <ul className="flex items-center gap-6 md:gap-8 text-[0.8125rem] md:text-[0.9375rem] font-light text-text-secondary">
               {navLinks.map((link) => (
                 <li key={link.label}>
                   <a
@@ -76,6 +76,17 @@ export default function Header() {
               ))}
             </ul>
           </nav>
+
+          {/* Mobile Menu Button */}
+          <button
+            type="button"
+            onClick={() => setIsOpen((open) => !open)}
+            className="sm:hidden w-10 h-10 rounded-full border border-border-color bg-surface/80 text-text-primary flex items-center justify-center"
+            aria-label={isOpen ? "Close navigation" : "Open navigation"}
+            aria-expanded={isOpen}
+          >
+            {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
         </div>
       </header>
 
@@ -83,7 +94,7 @@ export default function Header() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            className="fixed inset-0 z-[999] bg-bg flex flex-col justify-between p-8 pt-24 md:hidden"
+            className="fixed inset-0 z-[999] bg-bg flex flex-col justify-between p-6 pt-24 sm:hidden"
             initial={{ opacity: 0, y: -24 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -24 }}

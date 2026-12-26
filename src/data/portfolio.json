@@ -106,5 +106,41 @@
     "tags": ["Holiday Film", "Particle Physics", "Generative AI"],
     "featured": true,
     "galleryImages": []
+  },
+  {
+    "id": "7",
+    "title": "AJ 1 TV Commercial",
+    "category": "Story Based Videos",
+    "thumbnail": "/portfolio/AJ_1_TV.mp4",
+    "coverImage": "/portfolio/aj_1_tv_cover.jpg",
+    "previewVideo": "",
+    "fullVideo": "/portfolio/AJ_1_TV.mp4",
+    "description": "A polished commercial video for AJ 1 TV, combining clean product presentation, cinematic motion, and refined visual pacing.",
+    "tools": ["After Effects", "Premiere Pro", "Blender"],
+    "client": "AJ 1 TV",
+    "role": "Motion Designer",
+    "year": "2026",
+    "duration": "N/A",
+    "tags": ["Commercial", "Product Video", "Motion Graphics"],
+    "featured": true,
+    "galleryImages": []
+  },
+  {
+    "id": "8",
+    "title": "Bosch 01 Product Showcase",
+    "category": "Production Animation",
+    "thumbnail": "/portfolio/Bosch 01.mp4",
+    "coverImage": "/portfolio/bosch_01_cover.jpg",
+    "previewVideo": "",
+    "fullVideo": "/portfolio/Bosch 01.mp4",
+    "description": "A premium product showcase video for Bosch 01, designed with sharp visual transitions, controlled lighting, and a clear commercial presentation.",
+    "tools": ["After Effects", "Premiere Pro", "Blender"],
+    "client": "Bosch",
+    "role": "Motion Designer",
+    "year": "2026",
+    "duration": "N/A",
+    "tags": ["Commercial", "Product Showcase", "3D Motion"],
+    "featured": true,
+    "galleryImages": []
   }
 ]

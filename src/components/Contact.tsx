@@ -63,7 +63,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative pt-6 pb-16 lg:pt-10 lg:pb-24 px-6 lg:px-16 border-b border-border-color bg-bg overflow-hidden">
+    <section id="contact" className="relative pt-8 pb-12 sm:pb-16 lg:pt-10 lg:pb-24 px-4 sm:px-6 lg:px-16 border-b border-border-color bg-bg overflow-hidden">
       {/* Background glow effects */}
       <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[350px] h-[350px] bg-highlight/3 rounded-full blur-[100px] pointer-events-none" />
       <div className="absolute bottom-10 right-1/4 w-[250px] h-[250px] bg-highlight/2 rounded-full blur-[80px] pointer-events-none" />
@@ -71,7 +71,7 @@ export default function Contact() {
       <div className="max-w-[1150px] mx-auto relative z-10">
 
         {/* Section Header */}
-        <div className="text-center mb-12 flex flex-col items-center">
+        <div className="text-center mb-8 sm:mb-12 flex flex-col items-center">
           <div className="flex items-center gap-2 mb-2.5">
             <span className="text-[9px] font-sans font-bold tracking-[0.25em] text-highlight uppercase flex items-center gap-2">
               <span className="w-3.5 h-[1px] bg-highlight inline-block"></span>
@@ -87,7 +87,7 @@ export default function Contact() {
         </div>
 
         {/* Contact Layout Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
 
           {/* Left Column: Contact Cards */}
           <div className="lg:col-span-5 flex flex-col gap-4.5 w-full text-left">

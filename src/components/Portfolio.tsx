@@ -135,7 +135,7 @@ function StoryCard({ project, onOpen, index }: { project: Project; onOpen: () =>
     <div
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className={`flex flex-col ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-8 lg:gap-16 items-center w-full py-10 lg:py-16 border-b border-border-color/40 last:border-b-0`}
+      className={`flex flex-col ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-6 sm:gap-8 lg:gap-16 items-center w-full py-6 sm:py-10 lg:py-16 border-b border-border-color/40 last:border-b-0`}
     >
       {/* Media Block */}
       <div 
@@ -334,18 +334,18 @@ export default function Portfolio() {
   const images3dProjects = typedProjects.filter(p => p.category === "3D Images");
 
   return (
-    <section id="portfolio" className="relative pt-8 pb-6 lg:pt-14 lg:pb-10 px-6 lg:px-16 border-b border-border-color">
+    <section id="portfolio" className="relative pt-6 pb-6 sm:pb-10 lg:pt-14 lg:pb-10 px-4 sm:px-6 lg:px-16 border-b border-border-color overflow-hidden">
       <div className="max-w-[1360px] mx-auto">
         
         {/* Section Header */}
-        <div className="mb-16 pb-6 border-b border-border-color text-left">
-          <h2 className="font-serif italic font-normal text-4xl md:text-5xl text-text-primary tracking-tight">
+        <div className="mb-8 sm:mb-12 lg:mb-16 pb-4 sm:pb-6 border-b border-border-color text-left">
+          <h2 className="font-serif italic font-normal text-3xl sm:text-4xl md:text-5xl text-text-primary tracking-tight leading-tight">
             Selected projects & case studies
           </h2>
         </div>
 
         {/* 1. Production Animation Section */}
-        <div className="mb-20 lg:mb-28">
+        <div className="mb-12 sm:mb-16 lg:mb-28">
           <div className="flex flex-col items-start text-left mb-10">
             <div className="flex items-center gap-2 mb-2 select-none">
               <span className="text-[9px] font-mono tracking-[0.2em] text-highlight bg-highlight/10 px-2 py-0.5 rounded">
@@ -360,7 +360,7 @@ export default function Portfolio() {
             </h3>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-8 lg:gap-12">
             {productionProjects.map((project) => (
               <ProductionCard
                 key={project.id}
@@ -375,7 +375,7 @@ export default function Portfolio() {
         </div>
 
         {/* 2. Story Based Animation Section */}
-        <div className="mb-20 lg:mb-28">
+        <div className="mb-12 sm:mb-16 lg:mb-28">
           <div className="flex flex-col items-start text-left mb-10">
             <div className="flex items-center gap-2 mb-2 select-none">
               <span className="text-[9px] font-mono tracking-[0.2em] text-highlight bg-highlight/10 px-2 py-0.5 rounded">
@@ -406,7 +406,7 @@ export default function Portfolio() {
         </div>
 
         {/* 3. 3D Images Section */}
-        <div className="mb-12">
+        <div className="mb-12 sm:mb-16 lg:mb-28">
           <div className="flex flex-col items-start text-left mb-10">
             <div className="flex items-center gap-2 mb-2 select-none">
               <span className="text-[9px] font-mono tracking-[0.2em] text-highlight bg-highlight/10 px-2 py-0.5 rounded">
@@ -421,9 +421,9 @@ export default function Portfolio() {
             </h3>
           </div>
 
-          <div className="flex flex-col sm:flex-row justify-start gap-6 lg:gap-8 max-w-4xl">
+          <div className="flex flex-col sm:flex-row justify-start gap-5 sm:gap-6 lg:gap-8 max-w-4xl">
             {images3dProjects.map((project) => (
-              <div key={project.id} className="w-full max-w-[420px] sm:w-[400px]">
+              <div key={project.id} className="w-full sm:w-[400px] max-w-full">
                 <Image3DCard
                   project={project}
                   onOpen={() => {

@@ -42,6 +42,35 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Global mobile-safe layout defaults */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Mobile styles */
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
+  }
+
+  section {
+    scroll-margin-top: 64px;
+  }
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

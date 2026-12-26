@@ -121,13 +121,13 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="relative pt-8 pb-6 md:pt-12 md:pb-10 bg-[#050505] px-6 md:px-12">
+    <section id="about" className="relative pt-8 pb-6 md:pt-12 md:pb-10 bg-[#050505] px-4 sm:px-6 md:px-12 overflow-hidden">
       {/* Grid line separator */}
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-white/5 to-transparent" />
 
-      <div className="max-w-7xl mx-auto flex flex-col gap-12 md:gap-16">
+      <div className="max-w-7xl mx-auto flex flex-col gap-8 md:gap-16">
         <motion.div
-          className="grid lg:grid-cols-5 gap-12 lg:gap-16 items-center"
+          className="grid lg:grid-cols-5 gap-8 lg:gap-16 items-center"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -143,7 +143,7 @@ export default function About() {
               </span>
             </div>
 
-            <h2 className="text-4xl md:text-6xl font-serif font-light tracking-tight text-white mb-6 leading-tight lining-nums">
+            <h2 className="text-3xl sm:text-4xl md:text-6xl font-serif font-light tracking-tight text-white mb-6 leading-tight lining-nums">
               3D Artist. <br />
               Animating <span className="text-[#EA7625]">Ideas.</span>
             </h2>
